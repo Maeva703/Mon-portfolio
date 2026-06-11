@@ -1,0 +1,491 @@
+--- Extracting PDF: CV_Maeva_Yasmine_KONAN_Data_Analyst_+15142405640.pdf ---
+
+--- Page 1 ---
+MAEVA YASMINE KONAN 
+DA TA  ANALY ST  | E TUD ES  D E  MARCH E  | B USI NE SS  I NT ELLIGE NCE  
++1 514-240-5640 | kmaevayasmine@gmail.com | Greenfield Park, QC, Canada  
+LinkedIn : maéva-yasmine-konan 
+ 
+P R O F I L  P R O F E S S I O N N E L 
+Analyste de données spécialisée  en codification de verbatims, Scripting 
+d'enquêtes et visualisation (Power BI, Tableau, SurveyTogo). Habituée aux 
+environnements internationaux francophones,  transforme des données 
+complexes en insights stratégiques actionnables. Rigoureuse, orientée 
+résultats, maîtrise des méthodes CAWI et CATI. 
+E X P É R I E N CES  P R O F E S S I O N N E L L ES  
+Data Analyst / Chargée d'études 
+OpinionWay Afrique Subsaharienne — Abidjan, Côte d'Ivoire 
+Janv. 2025 – Janv. 2026 
+• Scripting des questions pour les enquêtes marketing avec Survey Togo 
+(CAWI, CATI). 
+• Codification et analyse de verbatims clients (études qualitatives et 
+quantitatives). 
+• Collecte, nettoyage et traitement de données d'enquêtes terrain et en 
+ligne. 
+• Production de tableaux de bord (Power BI, Tableau, Excel) et 
+recommandations stratégiques. 
+• Analyse de la satisfaction client et des tendances du marché africain. 
+Lead Google Student Developer 
+Google Developer Student Club — Abidjan, Côte d'Ivoire 
+2023 – 2024 
+• Direction d'un club technologique : encadrement d'équipe, ateliers 
+pratiques et hackathons. 
+• Organisation d'événements sur les technologies Google et l'innovation 
+numérique. 
+• Pilotage de projets orientés résolution de problèmes concrets dans la 
+communauté. 
+Développeur WINDEV (Stage) 
+DJOGANA Technologie — Abidjan, Côte d'Ivoire 
+Oct. – Déc. 2021 
+• Analyse des besoins et développement d'un logiciel de gestion de parc 
+automobile en WinDev. 
+F O R M A T I O NS  
+Master 2 — Informatique  
+AGITEL-FORMATION, Abidjan | 2023 – 2024 
+Licence Professionnelle — Informatique 
+AGITEL-FORMATION, Abidjan | 2021 – 2022 
+BTS — Informatique de Gestion 
+AGITEL-FORMATION, Abidjan | 2019 – 2021 
+ 
+COMPÉTENCES TECHNIQUES  
+BD :  SQL Server, MySQL, Oracle 
+Visualisation :  Power BI, Tableau, Excel 
+Enquêtes :  SurveyToGo, CAWI, CATI 
+ML :  Scikit-learn, TensorFlow 
+Cloud :  Google Cloud Platform 
+Code :  Python, SQL, WinDev 
+CERTIFICATIONS  
+Bootcamp Data Science — GOMYCODE 
+LinkedIn Learning — Data Analytics 
+Microsoft Power BI (en cours) 
+ENGAGEMENT S 
+Membre 
+Toastmasters International 
+Depuis janvier 2026 
+Core Team 
+WTM Cloud Abidjan 
+2023 – 2024 
+Core Team 
+GDG Cloud Abidjan 
+2023 – 2024 
+LANGUES  
+Français :  Langue maternelle 
+Anglais :  Niveau intermédiaire 
+SOFT SKILLS  
+Rigueur & précision analytique 
+Communication & leadership 
+Gestion de projets data 
+Esprit d'équipe & collaboration 
+Orientation résultats 
+REFERENCES  
+ 
+M. Anassé Yahanan Bouagba  
+Chargé d’étude quantitative Sénior  
+Opinionway Afrique Subsaharienne 
+ 
+Contact :  
+aybouagba@opinionway.com 
++225 0748466748 (personnel) 
++225 0798136920 (Bureau) 
+ 
+
+--- Extracting PPTX: Soutenance_Mae_FINAL.pptx ---
+
+--- Slide 1 ---
+RÉPUBLIQUE DE CÔTE D'IVOIRE — ISI-NTIC — AGITEL-FORMATION
+MÉMOIRE DE FIN DE CYCLE DE MASTER PROFESSIONNEL EN INFORMATIQUE
+OPTIMISATION COLLABORATIVE
+DE LA CODIFICATION DES
+RÉPONSES OUVERTES À L'AIDE
+DE L'INTELLIGENCE ARTIFICIELLE
+Cas de OpinionWay Afrique Subsaharienne
+MAÎTRE DE STAGE
+M. Prince KIDJO
+Senior Data Analyst Scripter
+PRÉSENTÉ PAR
+Maeva Yasmine Konan
+DIRECTEUR DE MÉMOIRE
+Dr. GOUHO BI J.B.
+Sous-directeur ISI-NTIC
+2023 – 2024
+
+--- Slide 2 ---
+PLAN DE LA PRÉSENTATION
+01
+Introduction
+02
+Cadre de référence
+03
+Étude conceptuelle
+04
+Étude technique
+05
+Mise en œuvre et résultats
+06
+Conclusion et perspectives
+
+--- Slide 3 ---
+01
+Introduction
+
+--- Slide 4 ---
+Introduction
+OpinionWay Afrique Subsaharienne
+4 / 25
+Contexte
+Marché mondial des études : 140 Mds$ (2023). La codification des réponses ouvertes reste le maillon le plus artisanal de la chaîne de valeur.
+
+Chez OpinionWay SSA, un corpus standard de 4 000-5 000 verbatims mobilise 7 à 9 jours ouvrés pour un codeur à temps plein.
+Enjeu
+Les LLM (GPT, Claude, Gemini) peuvent assister la classification sémantique des verbatims. L'enjeu : articuler IA et expertise humaine locale.
+PROBLÉMATIQUE
+Dans quelle mesure un dispositif hybride LLM-humain peut-il optimiser la codification des verbatims par rapport au processus manuel en contexte africain francophone ?
+
+--- Slide 5 ---
+Questions de recherche
+OpinionWay Afrique Subsaharienne
+5 / 25
+QR1
+Quelle est la performance et quelles sont les limites du processus de codification manuel actuel ?
+QR2
+Quelle configuration technique du LLM optimise la classification en contexte africain francophone ?
+QR3
+Quels gains mesurables le dispositif hybride permet-il d'obtenir par rapport au processus existant ?
+QR4
+Quels facteurs influencent l'acceptation du dispositif par les analystes codeurs ?
+
+--- Slide 6 ---
+02
+Cadre de référence
+
+--- Slide 7 ---
+OpinionWay Afrique Subsaharienne
+OpinionWay Afrique Subsaharienne
+7 / 25
+OpinionWay
+Institut d'études marketing et sondages fondé en 2000 à Paris. Détenu par Les Echos-Le Parisien (LVMH). Membre du réseau WIN (46 pays).
+OpinionWay SSA (depuis 2020)
+Bureau à Abidjan, Côte d'Ivoire
+Directrice : Mme F. de Bigault de Granrut
+Zone : Afrique subsaharienne francophone
+Qualitative
+Contrôle Qualité
+Data Processing
+← Stage
+Terrain
+Quantitative
+Stage : Scripter Data Analyste — Scripting questionnaires + Codification verbatims
+
+--- Slide 8 ---
+Trois piliers conceptuels
+OpinionWay Afrique Subsaharienne
+8 / 25
+Codification des
+réponses ouvertes
+Verbatim → code(s) via un code frame prédéfini. Fiabilité mesurée par le coefficient Kappa de Cohen (κ ≥ 0,80 = accord presque parfait).
+Large Language
+Models (LLM)
+Architecture Transformer + self-attention. Few-shot learning : classification sans réentraînement, à partir d'exemples dans le prompt.
+Human-in-the-Loop
+(HITL)
+Collaboration IA-humain par routage selon le score de confiance. L'humain intervient là où l'IA hésite ou ne comprend pas.
+
+--- Slide 9 ---
+Spécificités du terrain africain francophone
+OpinionWay Afrique Subsaharienne
+9 / 25
+3 types de difficultés identifiées dans notre pratique de codification
+Faux ami linguistique
+« Ça gâte même pas »
+= Satisfaction (≠ sens standard)
+Erreur de polarité complète pour un LLM
+Litote culturelle
+« On fait avec ce qu'on a »
+= Insatisfaction (résignation)
+Le LLM code en satisfaction neutre
+Langues locales
+« Baara » (dioula)
+= Travail
+Le LLM ne peut pas interpréter
+
+--- Slide 10 ---
+Diagnostic du processus actuel
+OpinionWay Afrique Subsaharienne
+10 / 25
+Cadrage
+→
+Calibration
+→
+Codification
+(7-9 jours)
+→
+Contrôle
+qualité
+Tension temporelle
+4 000-5 000 verbatims/étude. 7-9 jours pour un codeur. Principal goulot d'étranglement de la chaîne de production.
+Tension qualitative
+Fatigue décisionnelle après 3-4h de codification continue. Baisse de vigilance. Aucun indicateur de fiabilité inter-codeurs (Kappa non mesuré).
+Tension cognitive
+L'essentiel du temps consacré aux cas évidents, au détriment des cas complexes nécessitant une réelle expertise analytique.
+
+--- Slide 11 ---
+Panorama des solutions existantes
+OpinionWay Afrique Subsaharienne
+11 / 25
+→ Aucune solution ne répond simultanément aux 3 exigences du terrain. Nécessité de concevoir une approche hybride sur mesure.
+
+--- Slide 12 ---
+Architecture du dispositif hybride : 3 circuits
+OpinionWay Afrique Subsaharienne
+12 / 25
+
+--- Slide 13 ---
+03
+Étude conceptuelle
+
+--- Slide 14 ---
+Choix du paradigme : pourquoi le HITL ?
+OpinionWay Afrique Subsaharienne
+14 / 25
+Comparaison de 3 paradigmes de collaboration Humain-IA
+Le HITL recentre le codeur sur l'analyse à forte valeur ajoutée : litotes culturelles, verbatims multi-dimensionnels, expressions en langues locales. 60-70% des verbatims sont évidents → automatisés.
+
+--- Slide 15 ---
+Choix techniques : routage, prompting, fournisseurs
+OpinionWay Afrique Subsaharienne
+15 / 25
+Routage ternaire
+3 circuits (auto-validation / révision assistée / humain). 1 seul appel API par verbatim. Corrige les biais culturels via l'humain ciblé.
+RETENU
+Zero-shot (POC v1)
+Logique de démonstration : si le dispositif fonctionne sans exemples, il ne pourra que s'améliorer en few-shot. Le few-shot est l'axe d'amélioration prioritaire.
+RETENU
+Multi-fournisseurs
+OpenAI (GPT-4o, mini, turbo) + Anthropic (Claude Sonnet 4, Haiku 4.5) + Google (Gemini 1.5 Pro, Flash, 2.0 Flash). Pérennité + comparabilité.
+3 INTÉGRÉS
+
+--- Slide 16 ---
+04
+Étude technique
+
+--- Slide 17 ---
+Pile technologique
+OpinionWay Afrique Subsaharienne
+17 / 25
+Aucune infrastructure serveur requise. Tout fonctionne en local sur le poste de l'analyste.
+
+--- Slide 18 ---
+Pipeline et interface VerbatimAI
+1
+Auth.
+→
+2
+Import
+→
+3
+LLM
+→
+4
+Révision
+→
+5
+Export
+Import des données
+Codification automatique (297/500)
+Prompt structuré : ① Consigne système (rôle, JSON strict, confiance 0-100)  ② Code frame (22 codes)  ③ Verbatim brut
+OpinionWay Afrique Subsaharienne
+18 / 25
+
+--- Slide 19 ---
+05
+Mise en œuvre et résultats
+
+--- Slide 20 ---
+Résultats clés — GPT-4o | Seuil 90% | 500 verbatims
+OpinionWay Afrique Subsaharienne
+20 / 25
+91,8%
+Auto-validés
+(Circuit 1)
+459 / 500
+98,8%
+Taux de
+validation total
+494 / 500
+0,996
+Kappa de
+Cohen
+Accord quasi parfait
+29 min
+Traitement
+automatique
+3,5 s / verbatim
+Accord brut IA-humain : 99,6%
+Confiance moyenne : 90,3% | Coût API : ≈ 5$ | Erreurs API : 0 | Corpus : 22 codes télécoms
+
+--- Slide 21 ---
+Avant / Après : processus manuel vs VerbatimAI
+×16,5 plus rapide
+×50 moins cher
+κ = 0,996
+TAM 4,3/5
+
+--- Slide 22 ---
+Le Human-in-the-Loop en action
+C2 — Révision assistée (score 80%)
+« Je ne vois pas l’intérêt d’Orange »
+Hésitation code 19 vs 21. L’analyste tranche.
+C3 — Langue locale détectée (dioula)
+« Baara » → LLM signale « non interprétable »
+L’analyste traduit (travail) et code manuellement.
+C1 : 18× « C’est pour les riches » → même code 1, même score 90
+✓ Faux ami : « On m’a duré en agence » → code 17 correct
+L’IA ne décide jamais seule dans les cas ambigus ou culturellement spécifiques.
+OpinionWay Afrique Subsaharienne
+22 / 25
+
+--- Slide 23 ---
+Acceptation par les analystes (TAM) — QR4
+Questionnaire administré à 3 analystes codeurs (100% de l’équipe) — Échelle de Likert 1-5
+Prise en main < 15 min
+Gain de temps unanime
+Axe : expressions locales (3,7/5)
+OpinionWay Afrique Subsaharienne
+23 / 25
+
+--- Slide 24 ---
+Limites, recommandations et feuille de route
+OpinionWay Afrique Subsaharienne
+24 / 25
+Limites du POC
+•  Faux amis et litotes : erreur possible avec confiance élevée
+•  Absence de boucle de feedback : chaque session repart de zéro
+•  Corpus unique testé (500 verbatims, secteur télécoms)
+Feuille de route opérationnelle
+Phase 1
+0-4 mois
+Few-shot + glossaire 50 expressions locales
+Benchmark multi-modèles (Claude, Gemini)
+Phase 2
+4-9 mois
+Boucle de feedback automatique
+Test multi-secteurs (FMCG, banque, assurance)
+Déploiement serveur interne
+Phase 3
+9-18 mois
+RAG (Retrieval-Augmented Generation)
+Module code-switching
+Industrialisation MLOps
+
+--- Slide 25 ---
+Conclusion
+VerbatimAI démontre que la codification assistée par LLM est une piste viable en contexte africain francophone, à condition de maintenir l'humain au centre du dispositif.
+Le modèle de langage ne remplace pas le codeur ;
+il le libère des cas évidents pour le recentrer
+sur les cas où son expertise contextuelle
+fait réellement la différence.
+κ = 0,996
+91,8% auto
+29 min
+≈ 5$
+TAM 4,3/5
+Merci de votre aimable attention !
+Nous souhaitons la bienvenue aux questions et remarques du jury
+
+--- Slide 26 ---
+PROFESSIONAL MASTER'S THESIS IN COMPUTER SCIENCE
+COLLABORATIVE OPTIMIZATION
+OF OPEN-ENDED RESPONSE CODING
+IN MARKETING STUDIES USING AI
+Case of OpinionWay Sub-Saharan Africa
+INTERNSHIP SUPERVISOR
+Mr. Prince KIDJO
+Senior Data Analyst Scripter
+PRESENTED BY
+YAO Aman Maeva Alexis
+THESIS DIRECTOR
+Dr. GOUHO BI J.B.
+Deputy Director ISI-NTIC
+ISI-NTIC | AGITEL-FORMATION | 2024– 2025
+
+--- Slide 27 ---
+SUMMARY
+01
+Project Framework
+02
+Solution Design
+03
+Results & Evaluation
+
+--- Slide 28 ---
+01
+Project Framework
+
+--- Slide 29 ---
+OpinionWay Afrique Subsaharienne
+EN 2 / 5
+Context, Problem & Challenges
+CONTEXT
+Open-ended response coding: most time-consuming step in the marketing research chain. At OpinionWay SSA: 7–9 working days for a standard study (4,000–5,000 verbatims).
+KEY CHALLENGES — Sub-Saharan Francophone Africa
+Local false friends · Cultural litotes · Verbatims in local languages (Nouchi, Dioula, Pidgin).
+No prior academic research on this specific context.
+RESEARCH QUESTION
+To what extent can a hybrid LLM-human system optimize verbatim coding compared to the manual process in a French-speaking African context?
+
+--- Slide 30 ---
+02
+Solution Design
+
+--- Slide 31 ---
+Key Design Decisions
+OpinionWay Afrique Subsaharienne
+6 / 12
+HITL with confidence routing
+LLM auto-validates clear cases. Human focuses on ambiguous verbatims, cultural nuances, local languages.
+Ternary routing architecture
+Circuit 1: auto-validation | Circuit 2: assisted review | Circuit 3: full human coding (local languages).
+Zero-shot prompting (POC)
+If system works without examples, it can only improve with few-shot. Few-shot = priority improvement axis.
+Multi-provider architecture
+OpenAI (GPT-4o) + Anthropic (Claude) + Google (Gemini). 9 models integrated. Sustainability + comparability.
+
+--- Slide 32 ---
+03
+Results & Evaluation
+
+--- Slide 33 ---
+OpinionWay Afrique Subsaharienne
+EN 4 / 5
+Key Results — GPT-4o | 90% threshold | 500 verbatims
+91.8%
+Auto-validated
+(Circuit 1)
+459 / 500
+98.8%
+Total validation
+rate
+494 / 500
+0.996
+Cohen's
+Kappa
+Near-perfect
+29 min
+AI processing
+time
+3.5s / verbatim
+Raw agreement: 99.6%  ·  Mean confidence: 90.3%  ·  API cost: ≈ $5  ·  API errors: 0
+
+--- Slide 34 ---
+Conclusion
+VerbatimAI demonstrates that LLM-assisted coding is a viable path in the French-speaking African context, provided the human remains at the center.
+The language model does not replace the coder;
+it frees them from obvious cases to focus on where
+their contextual expertise truly matters.
+κ = 0.996
+91.8% auto
+29 min
+≈ $5
+TAM 4.3/5
+Thank you for your attention!
+We welcome the jury's questions and remarks
